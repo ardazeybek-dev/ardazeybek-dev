@@ -135,7 +135,10 @@ each one useful within ten seconds of installing it.
 
 | App | What it does |
 | --- | --- |
-| **[aktar](https://github.com/ardazeybek-dev/aktar)** | Reads a bank statement, matches payments to people, fills the web panel · in use at a customer |
+| **[aktar](https://github.com/ardazeybek-dev/aktar)** | Reads a bank statement, matches payments to people, fills the web panel |
+| **[php-magaza](https://github.com/ardazeybek-dev/php-magaza)** | Online store in plain PHP 8.2: PayTR payment, cargo labels, SMS, B2B catalog, admin panel, 31-check end-to-end test |
+| **[forum-arastirma](https://github.com/ardazeybek-dev/forum-arastirma)** | Collects every comment from matching Reddit, Hacker News and Turkish forum threads into one clean report · Python |
+| **[fastkeys-pano](https://github.com/ardazeybek-dev/fastkeys-pano)** | Windows board that shows all your text-expander prompts on one screen · Python + WebView2 |
 | **[chatterfix](https://github.com/ardazeybek-dev/chatterfix)** | Windows tray app that fixes the phantom double click of a worn mouse · C# / .NET |
 
 ## 🎨 In the Browser
