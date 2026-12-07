@@ -149,6 +149,18 @@ More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=re
 
 ---
 
+## 🎓 Certifications
+
+20 verified certificates in AI, LLM systems and machine learning (2026) · [all on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
+
+| Issuer | Certificates |
+| --- | --- |
+| <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" /> | [Claude Code in Action](https://academy.claude.com/badges/fd1530f2-1a61-4d44-9810-2ada11359277) · [Intro to MCP](https://academy.claude.com/badges/08730f73-c7f6-4e02-9f78-d4dcb0d3a0e1) · [AI Fluency](https://academy.claude.com/badges/929cc394-cb9f-48d7-9b76-77dcb385b0a3) · [Claude Code 101](https://academy.claude.com/badges/9772f4c2-42f9-4f7e-a221-8cd12ec726ab) · [MCP: Advanced Topics](https://academy.claude.com/badges/1b124f79-0f65-43b4-a85a-12cba8ef60dd) · [Human-Agent Teams](https://academy.claude.com/badges/f8433c10-b296-4b50-8c3c-7fd78344e5c1) |
+| <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /> | [Python](https://www.kaggle.com/learn/certification/seyidardazeybek/python) · [Intro to SQL](https://www.kaggle.com/learn/certification/seyidardazeybek/intro-to-sql) · [Intro to Machine Learning](https://www.kaggle.com/learn/certification/seyidardazeybek/intro-to-machine-learning) · [Pandas](https://www.kaggle.com/learn/certification/seyidardazeybek/pandas) · [Intermediate Machine Learning](https://www.kaggle.com/learn/certification/seyidardazeybek/intermediate-machine-learning) · [Data Visualization](https://www.kaggle.com/learn/certification/seyidardazeybek/data-visualization) |
+| <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" /> | [Intro to Generative AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009184) · [Intro to LLMs](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009600) · [Transformer Models and BERT Model](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009755) · [Intro to Image Generation](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009808) · [Responsible AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30175703) · [Attention Mechanism](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30175910) · [Encoder-Decoder Architecture](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30176098) · [Image Captioning Models](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30176207) |
+
+---
+
 ## 🐍 Watch the Snake Eat My Contributions
 
 <p align="center">
