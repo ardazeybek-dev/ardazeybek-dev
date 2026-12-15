@@ -117,13 +117,6 @@ each one useful within ten seconds of installing it.
 | **[efatura](https://github.com/ardazeybek-dev/efatura)** | Reads e-Fatura / e-Arşiv (UBL-TR) XML, checks the totals — finds real errors in 8 of GİB's own 30 samples | `pip install efatura-tr` |
 | **[bordro](https://github.com/ardazeybek-dev/bordro)** | Payroll: gross ↔ net with the 12-month cumulative income tax · TypeScript | `npm i bordro` |
 
-## 📦 More packages
-
-| Package | What it does |
-| --- | --- |
-| **[kilim](https://github.com/ardazeybek-dev/kilim)** | Collaborative-editing CRDT for the browser, Rust → WebAssembly · `npm install @ardazeybek-dev/kilim` |
-| **[shapesmith](https://github.com/ardazeybek-dev/shapesmith)** | JSON samples → TypeScript, Zod and JSON Schema; Rust compiled to WebAssembly · [playground](https://ardazeybek-dev.github.io/shapesmith/) · `npm install shapesmith` |
-
 ## 🧩 Apps
 
 | App | What it does |
