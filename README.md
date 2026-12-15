@@ -146,7 +146,7 @@ More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=re
 | <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM" /> | [Getting Started with Generative AI](https://www.credly.com/badges/9572f371-024c-42db-bb59-4f687046aad5) |
 | <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" /> | [Databricks Fundamentals Accreditation](https://customer-academy.databricks.com/learn/courses/2308/databricks-fundamentals-accreditation) |
 
-57 certificates in total · [more on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
+60 certificates in total · [more on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
 
 ---
 
