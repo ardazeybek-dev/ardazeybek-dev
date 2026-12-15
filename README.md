@@ -121,11 +121,11 @@ each one useful within ten seconds of installing it.
 
 | App | What it does |
 | --- | --- |
+| **[simit-martisi](https://github.com/ardazeybek-dev/simit-martisi)** | 3D mobile game: a seagull flies the Bosphorus catching simit · live on App Store and Google Play · [download](https://ardazeybek-dev.github.io/simit-martisi/get.html) |
+| **[cihaz-servis-merkezi](https://github.com/ardazeybek-dev/cihaz-servis-merkezi)** | Device service center on ASP.NET Core + SQL Server: warranty lookup, service tickets, training with QR-verifiable certificates · [live](https://130-94-1-165.sslip.io) |
 | **[aktar](https://github.com/ardazeybek-dev/aktar)** | Reads a bank statement, matches payments to people, fills the web panel |
 | **[php-magaza](https://github.com/ardazeybek-dev/php-magaza)** | Online store in plain PHP 8.2: PayTR payment, cargo labels, SMS, B2B catalog, admin panel, 31-check end-to-end test |
 | **[forum-arastirma](https://github.com/ardazeybek-dev/forum-arastirma)** | Collects every comment from matching Reddit, Hacker News and Turkish forum threads into one clean report · Python |
-| **[fastkeys-pano](https://github.com/ardazeybek-dev/fastkeys-pano)** | Windows board that shows all your text-expander prompts on one screen · Python + WebView2 |
-| **[chatterfix](https://github.com/ardazeybek-dev/chatterfix)** | Windows tray app that fixes the phantom double click of a worn mouse · C# / .NET |
 
 ## 🎨 In the Browser
 
