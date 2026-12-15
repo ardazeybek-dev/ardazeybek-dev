@@ -1,15 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=160&section=header" alt="header banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=140&section=header" alt="header banner" />
 
 <h1 align="center">Hi there, I'm Arda 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8E2DE2&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;LLM+Systems+%26+AI+Products;Rust+%2B+WebAssembly;Distributed+Systems+%26+CRDTs;Open-Source+Tools" alt="typing intro" />
-</p>
-
-<p align="center">
   Full-stack developer at <b>Tech Talent Space</b>, building <a href="https://www.qahirescout.com">Qalentis</a> &mdash;
-  an AI-powered hiring and HR performance platform. On the side I build open-source tools in
-  Rust, Go, Zig, F#, Java, C# and Python, shipped with tests, CI and, where it fits, a live demo.
+  an AI-powered hiring and HR performance platform.<br/>
+  On the side I build tested open-source tools, most with a live demo.
 </p>
 
 <p align="center">
@@ -17,98 +13,37 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white" alt="Zig" />
-  <img src="https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=white" alt="F#" />
-  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 ---
 
-## 🔬 Systems & Algorithms — live in the browser
+## ⭐ Featured projects
 
 | Project | What it does | |
 | --- | --- | --- |
-| **[kilim](https://github.com/ardazeybek-dev/kilim)** | Conflict-free collaborative editing: an RGA sequence CRDT in Rust → WebAssembly | [demo](https://ardazeybek-dev.github.io/kilim/) |
-| **[raft-lab](https://github.com/ardazeybek-dev/raft-lab)** | Raft consensus from scratch in Go, 500-seed deterministic fault injection | [demo](https://ardazeybek-dev.github.io/raft-lab/) |
-| **[chunkmap](https://github.com/ardazeybek-dev/chunkmap)** | Finds duplicated bytes across and *inside* files: FastCDC + BLAKE3, one static Zig binary | [report](https://ardazeybek-dev.github.io/chunkmap/) |
-| **[subdrift](https://github.com/ardazeybek-dev/subdrift)** | Fixes out-of-sync subtitles: FFT cross-correlation, framerate drift, Viterbi for cut scenes · F# | [report](https://ardazeybek-dev.github.io/subdrift/) |
-| **[twinlens](https://github.com/ardazeybek-dev/twinlens)** | Near-duplicate photos via pHash + BK-tree, keeps the best shot, fully undoable · Python | [report](https://ardazeybek-dev.github.io/twinlens/) |
 | **[microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel)** | Full stack: dynamic RBAC, RabbitMQ RPC, pgvector RAG, 99 integration tests | [demo](https://ardazeybek-dev.github.io/microservice-management-panel/) |
+| **[spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders)** | Two Spring Boot services over Kafka: retries, dead letter topic, idempotent consumers | |
+| **[kilim](https://github.com/ardazeybek-dev/kilim)** | Collaborative editing CRDT in Rust → WebAssembly | [demo](https://ardazeybek-dev.github.io/kilim/) |
+| **[raft-lab](https://github.com/ardazeybek-dev/raft-lab)** | Raft consensus from scratch in Go, 500-seed fault injection | [demo](https://ardazeybek-dev.github.io/raft-lab/) |
+| **[trkit](https://github.com/ardazeybek-dev/trkit)** | Correct Turkish casing, slugify, TCKN / IBAN validation · `pip install trkit` | |
+| **[bordro](https://github.com/ardazeybek-dev/bordro)** | Turkish payroll: gross ↔ net with cumulative income tax · `npm i bordro` | |
 
-## ⭐ Featured — [spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders)
+## 🤝 Open source contributions
 
-Two Spring Boot microservices that talk only through Apache Kafka: key-based ordering, parallel
-consumers with row locking, retries, a dead letter topic and idempotent consumers — each failure
-triggered by hand and covered by a test.
-
-```mermaid
-flowchart LR
-    client([client])
-    subgraph order-service
-        api[REST API] --> odb[(orders)]
-        srl[stock-results listener] --> odb
-    end
-    subgraph Kafka
-        orders[[orders]]
-        results[[stock-results]]
-        dlt[[orders.DLT]]
-    end
-    subgraph inventory-service
-        ol[orders listener] --> idb[(products +<br/>processed events)]
-    end
-
-    client -->|POST /orders| api
-    api -->|OrderCreated<br/>key = orderId| orders
-    orders --> ol
-    ol -->|StockResult| results
-    ol -. failed after retries .-> dlt
-    results --> srl
-```
+| Project | Pull request | |
+| --- | --- | --- |
+| **[OpsiMate](https://github.com/OpsiMate/OpsiMate)** | [Remove unused imports and variables in the Alerts components](https://github.com/OpsiMate/OpsiMate/pull/1522) | ✅ merged |
 
 <details>
-<summary>Order lifecycle</summary>
-
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant O as order-service
-    participant K as Kafka
-    participant I as inventory-service
-    C->>O: POST /orders
-    O->>K: OrderCreated
-    O-->>C: 201 PENDING
-    K->>I: OrderCreated
-    I->>I: check eventId, lock row, reserve stock
-    I->>K: StockResult
-    K->>O: StockResult
-    O->>O: CONFIRMED / REJECTED
-```
-
-</details>
-
----
-
-## 🇹🇷 Türkiye toolkit
-
-Small, tested libraries for the Turkish data that general-purpose tools get wrong —
-each one useful within ten seconds of installing it.
+<summary><b>🇹🇷 Türkiye toolkit</b> — 8 tested libraries for Turkish data</summary>
 
 | Package | What it does | Install |
 | --- | --- | --- |
@@ -121,14 +56,15 @@ each one useful within ten seconds of installing it.
 | **[efatura](https://github.com/ardazeybek-dev/efatura)** | Reads e-Fatura / e-Arşiv (UBL-TR) XML, checks the totals — finds real errors in 8 of GİB's own 30 samples | `pip install efatura-tr` |
 | **[bordro](https://github.com/ardazeybek-dev/bordro)** | Payroll: gross ↔ net with the 12-month cumulative income tax · TypeScript | `npm i bordro` |
 
-## 📦 More packages
+</details>
+
+<details>
+<summary><b>📦 More packages, apps and tools</b></summary>
 
 | Package | What it does |
 | --- | --- |
 | **[kilim](https://github.com/ardazeybek-dev/kilim)** | Collaborative-editing CRDT for the browser, Rust → WebAssembly · `npm install @ardazeybek-dev/kilim` |
 | **[shapesmith](https://github.com/ardazeybek-dev/shapesmith)** | JSON samples → TypeScript, Zod and JSON Schema; Rust compiled to WebAssembly · [playground](https://ardazeybek-dev.github.io/shapesmith/) · `npm install shapesmith` |
-
-## 🧩 Apps
 
 | App | What it does |
 | --- | --- |
@@ -138,17 +74,16 @@ each one useful within ten seconds of installing it.
 | **[fastkeys-pano](https://github.com/ardazeybek-dev/fastkeys-pano)** | Windows board that shows all your text-expander prompts on one screen · Python + WebView2 |
 | **[chatterfix](https://github.com/ardazeybek-dev/chatterfix)** | Windows tray app that fixes the phantom double click of a worn mouse · C# / .NET |
 
-## 🎨 In the Browser
+| In the browser | |
+| --- | --- |
+| **[K.I.T.T.](https://github.com/ardazeybek-dev/K.I.T.T)** | Knight Rider cockpit with an LLaMA-3 brain, one HTML file · [live demo](https://kitt-arda.shipstatic.com) |
 
-**[K.I.T.T.](https://github.com/ardazeybek-dev/K.I.T.T)** — Knight Rider cockpit with an LLaMA-3 brain, one HTML file · [live demo](https://kitt-arda.shipstatic.com)
+More on my [repositories page](https://github.com/ardazeybek-dev?tab=repositories).
 
-More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=repositories).
+</details>
 
----
-
-## 🎓 Certifications
-
-57 verified certificates in AI, LLM systems and machine learning (2026) · [selected ones on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
+<details>
+<summary><b>🎓 Certifications</b> — 57 in AI, LLM systems and ML (Anthropic, Google Cloud, Kaggle, Hugging Face, IBM, Databricks)</summary>
 
 | Issuer | Certificates |
 | --- | --- |
@@ -159,9 +94,9 @@ More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=re
 | <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" /> | [Databricks Fundamentals Accreditation](https://customer-academy.databricks.com/learn/courses/2308/databricks-fundamentals-accreditation) |
 | <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" /> | [Intro to Generative AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009184) · [Intro to LLMs](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009600) · [Transformer Models and BERT Model](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009755) · [Intro to Image Generation](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009808) · [Responsible AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30175703) · [Attention Mechanism](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30175910) · [Encoder-Decoder Architecture](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30176098) · [Image Captioning Models](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30176207) · [MLOps for Generative AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30225322) · [Responsible AI: Fairness & Bias](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30225408) |
 
----
+</details>
 
-## 🐍 Watch the Snake Eat My Contributions
+---
 
 <p align="center">
   <picture>
@@ -171,14 +106,6 @@ More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=re
   </picture>
 </p>
 
----
-
-<p align="center">
-  <img width="85%" src="assets/quotes.svg" alt="rotating programming quotes" />
-</p>
-
----
-
 <p align="center">
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ardazybk18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
   <a href="https://www.linkedin.com/in/seyid-arda-zeybek"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
@@ -186,8 +113,4 @@ More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=re
   <a href="https://www.npmjs.com/~ardazeybek-dev"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=800&color=39D353&center=true&vCenter=true&width=520&lines=Thanks+for+visiting!+%F0%9F%91%8B;Keep+building+cool+things+%F0%9F%9A%80;Complexity+is+easy%3B+simplicity+takes+courage" alt="footer typing animation" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,100:8E2DE2&height=120&section=footer" alt="footer banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,100:8E2DE2&height=100&section=footer" alt="footer banner" />
