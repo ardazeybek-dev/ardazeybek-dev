@@ -45,7 +45,6 @@
 
 | Project | What it does | |
 | --- | --- | --- |
-| **[kilim](https://github.com/ardazeybek-dev/kilim)** | Conflict-free collaborative editing: an RGA sequence CRDT in Rust → WebAssembly | [demo](https://ardazeybek-dev.github.io/kilim/) |
 | **[raft-lab](https://github.com/ardazeybek-dev/raft-lab)** | Raft consensus from scratch in Go, 500-seed deterministic fault injection | [demo](https://ardazeybek-dev.github.io/raft-lab/) |
 | **[chunkmap](https://github.com/ardazeybek-dev/chunkmap)** | Finds duplicated bytes across and *inside* files: FastCDC + BLAKE3, one static Zig binary | [report](https://ardazeybek-dev.github.io/chunkmap/) |
 | **[subdrift](https://github.com/ardazeybek-dev/subdrift)** | Fixes out-of-sync subtitles: FFT cross-correlation, framerate drift, Viterbi for cut scenes · F# | [report](https://ardazeybek-dev.github.io/subdrift/) |
