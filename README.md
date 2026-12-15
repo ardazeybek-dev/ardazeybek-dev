@@ -13,14 +13,26 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white" alt="Zig" />
+  <img src="https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=white" alt="F#" />
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
 </p>
 
 ---
@@ -32,7 +44,7 @@
 | **[microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel)** | Full stack panel: role-based access, RabbitMQ RPC, PostgreSQL, AI search, 99 integration tests | [demo](https://ardazeybek-dev.github.io/microservice-management-panel/) |
 | **[cihaz-servis-merkezi](https://github.com/ardazeybek-dev/cihaz-servis-merkezi)** | Device service center on ASP.NET Core + SQL Server: warranty lookup, service tickets, training with QR certificates | [live](https://130-94-1-165.sslip.io) |
 | **[spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders)** | Two Spring Boot microservices over Kafka: retries, dead letter topic, idempotent consumers | |
-| **[simit-martisi](https://github.com/ardazeybek-dev/simit-martisi)** | 3D mobile game: a seagull flies the Bosphorus catching simit · on App Store and Google Play | [play](https://ardazeybek-dev.github.io/simit-martisi/) |
+| **[simit-martisi](https://github.com/ardazeybek-dev/simit-martisi)** | 3D mobile game: a seagull flies the Bosphorus catching simit · on App Store and Google Play | [download](https://ardazeybek-dev.github.io/simit-martisi/get.html) |
 | **[trkit](https://github.com/ardazeybek-dev/trkit)** | Turkish text tools: correct casing, slugify, TCKN / IBAN validation · `pip install trkit` | |
 
 <details>
@@ -81,7 +93,7 @@ More on my [repositories page](https://github.com/ardazeybek-dev?tab=repositorie
 | <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM" /> | [Getting Started with Generative AI](https://www.credly.com/badges/9572f371-024c-42db-bb59-4f687046aad5) |
 | <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" /> | [Databricks Fundamentals Accreditation](https://customer-academy.databricks.com/learn/courses/2308/databricks-fundamentals-accreditation) |
 
-[All 57 certificates on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
+57 certificates in total · [more on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
 
 ---
 
