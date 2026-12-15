@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  📄 <a href="https://github.com/ardazeybek-dev/cv/blob/main/Seyid-Arda-Zeybek-CV-EN.pdf"><b>CV (English)</b></a> &middot; <a href="https://github.com/ardazeybek-dev/cv/blob/main/Seyid-Arda-Zeybek-CV-TR.pdf"><b>CV (Türkçe)</b></a>
+  📄 <a href="https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-EN.pdf"><b>CV (English)</b></a> &middot; <a href="https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-TR.pdf"><b>CV (Türkçe)</b></a>
 </p>
 
 <p align="center">
@@ -29,18 +29,11 @@
 
 | Project | What it does | |
 | --- | --- | --- |
-| **[microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel)** | Full stack: dynamic RBAC, RabbitMQ RPC, pgvector RAG, 99 integration tests | [demo](https://ardazeybek-dev.github.io/microservice-management-panel/) |
-| **[spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders)** | Two Spring Boot services over Kafka: retries, dead letter topic, idempotent consumers | |
-| **[kilim](https://github.com/ardazeybek-dev/kilim)** | Collaborative editing CRDT in Rust → WebAssembly | [demo](https://ardazeybek-dev.github.io/kilim/) |
-| **[raft-lab](https://github.com/ardazeybek-dev/raft-lab)** | Raft consensus from scratch in Go, 500-seed fault injection | [demo](https://ardazeybek-dev.github.io/raft-lab/) |
-| **[trkit](https://github.com/ardazeybek-dev/trkit)** | Correct Turkish casing, slugify, TCKN / IBAN validation · `pip install trkit` | |
-| **[bordro](https://github.com/ardazeybek-dev/bordro)** | Turkish payroll: gross ↔ net with cumulative income tax · `npm i bordro` | |
-
-## 🤝 Open source contributions
-
-| Project | Pull request | |
-| --- | --- | --- |
-| **[OpsiMate](https://github.com/OpsiMate/OpsiMate)** | [Remove unused imports and variables in the Alerts components](https://github.com/OpsiMate/OpsiMate/pull/1522) | ✅ merged |
+| **[microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel)** | Full stack panel: role-based access, RabbitMQ RPC, PostgreSQL, AI search, 99 integration tests | [demo](https://ardazeybek-dev.github.io/microservice-management-panel/) |
+| **[cihaz-servis-merkezi](https://github.com/ardazeybek-dev/cihaz-servis-merkezi)** | Device service center on ASP.NET Core + SQL Server: warranty lookup, service tickets, training with QR certificates | [live](https://130-94-1-165.sslip.io) |
+| **[spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders)** | Two Spring Boot microservices over Kafka: retries, dead letter topic, idempotent consumers | |
+| **[simit-martisi](https://github.com/ardazeybek-dev/simit-martisi)** | 3D mobile game: a seagull flies the Bosphorus catching simit · on App Store and Google Play | [play](https://ardazeybek-dev.github.io/simit-martisi/) |
+| **[trkit](https://github.com/ardazeybek-dev/trkit)** | Turkish text tools: correct casing, slugify, TCKN / IBAN validation · `pip install trkit` | |
 
 <details>
 <summary><b>🇹🇷 Türkiye toolkit</b> — 8 tested libraries for Turkish data</summary>
@@ -59,12 +52,7 @@
 </details>
 
 <details>
-<summary><b>📦 More packages, apps and tools</b></summary>
-
-| Package | What it does |
-| --- | --- |
-| **[kilim](https://github.com/ardazeybek-dev/kilim)** | Collaborative-editing CRDT for the browser, Rust → WebAssembly · `npm install @ardazeybek-dev/kilim` |
-| **[shapesmith](https://github.com/ardazeybek-dev/shapesmith)** | JSON samples → TypeScript, Zod and JSON Schema; Rust compiled to WebAssembly · [playground](https://ardazeybek-dev.github.io/shapesmith/) · `npm install shapesmith` |
+<summary><b>📦 More apps and tools</b></summary>
 
 | App | What it does |
 | --- | --- |
@@ -82,19 +70,18 @@ More on my [repositories page](https://github.com/ardazeybek-dev?tab=repositorie
 
 </details>
 
-<details>
-<summary><b>🎓 Certifications</b> — 57 in AI, LLM systems and ML (Anthropic, Google Cloud, Kaggle, Hugging Face, IBM, Databricks)</summary>
+## 🎓 Certifications
 
-| Issuer | Certificates |
+| | |
 | --- | --- |
-| <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" /> | [Claude Code in Action](https://academy.claude.com/badges/fd1530f2-1a61-4d44-9810-2ada11359277) · [Intro to MCP](https://academy.claude.com/badges/08730f73-c7f6-4e02-9f78-d4dcb0d3a0e1) · [AI Fluency](https://academy.claude.com/badges/929cc394-cb9f-48d7-9b76-77dcb385b0a3) · [Claude Code 101](https://academy.claude.com/badges/9772f4c2-42f9-4f7e-a221-8cd12ec726ab) · [MCP: Advanced Topics](https://academy.claude.com/badges/1b124f79-0f65-43b4-a85a-12cba8ef60dd) · [Human-Agent Teams](https://academy.claude.com/badges/f8433c10-b296-4b50-8c3c-7fd78344e5c1) · [Intro to Evals](https://academy.claude.com/badges/c3beb901-8b4a-4d04-a0c1-c061c41c6813) · [Tool Use with the Messages API](https://academy.claude.com/badges/e23ced53-e9f6-4f0f-a8d4-f57532a709a9) · [Claude Platform 101](https://academy.claude.com/badges/2a42c88f-223e-4d3f-985b-f3d955499553) · [Claude 101](https://academy.claude.com/badges/c376b0c2-795c-4538-830a-90529fed56d6) · [AI Capabilities and Limitations](https://academy.claude.com/badges/38f5bd53-33cd-445b-aa41-b7a24aed9080) · [Intro to Claude Cowork](https://academy.claude.com/badges/7192da6d-4f47-4855-8875-77af202449cd) · [Intro to Claude Tag](https://academy.claude.com/badges/3ba88b32-02b8-47d0-a3e4-75094d9992f4) · [Deploying Claude Enterprise](https://academy.claude.com/badges/bda21cdc-725e-48f3-b129-b4cbb696d411) · [AI Fluency for Builders](https://academy.claude.com/badges/1766cd6b-5181-404d-aaf3-5a3b27f2df59) · [AI Fluency for Students](https://academy.claude.com/badges/818353fd-9f6e-4e8f-a9c3-bc90bd071716) · [AI Fluency for Small Businesses](https://academy.claude.com/badges/3455d889-dcd7-4431-a518-c7da9dfee64c) · [AI Fluency for Nonprofits](https://academy.claude.com/badges/ff2acb74-f7a4-49c8-bc96-8cda16627119) |
-| <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /> | [Python](https://www.kaggle.com/learn/certification/seyidardazeybek/python) · [Intro to SQL](https://www.kaggle.com/learn/certification/seyidardazeybek/intro-to-sql) · [Intro to Machine Learning](https://www.kaggle.com/learn/certification/seyidardazeybek/intro-to-machine-learning) · [Pandas](https://www.kaggle.com/learn/certification/seyidardazeybek/pandas) · [Intermediate Machine Learning](https://www.kaggle.com/learn/certification/seyidardazeybek/intermediate-machine-learning) · [Data Visualization](https://www.kaggle.com/learn/certification/seyidardazeybek/data-visualization) · [Intro to Programming](https://www.kaggle.com/learn/certification/seyidardazeybek/intro-to-programming) · [Intro to AI Ethics](https://www.kaggle.com/learn/certification/seyidardazeybek/intro-to-ai-ethics) · [Data Cleaning](https://www.kaggle.com/learn/certification/seyidardazeybek/data-cleaning) · [Machine Learning Explainability](https://www.kaggle.com/learn/certification/seyidardazeybek/machine-learning-explainability) · [Feature Engineering](https://www.kaggle.com/learn/certification/seyidardazeybek/feature-engineering) · [Advanced SQL](https://www.kaggle.com/learn/certification/seyidardazeybek/advanced-sql) · [Intro to Deep Learning](https://www.kaggle.com/learn/certification/seyidardazeybek/intro-to-deep-learning) · [Time Series](https://www.kaggle.com/learn/certification/seyidardazeybek/time-series) · [Computer Vision](https://www.kaggle.com/learn/certification/seyidardazeybek/computer-vision) · [Geospatial Analysis](https://www.kaggle.com/learn/certification/seyidardazeybek/geospatial-analysis) · [Intro to Game AI and RL](https://www.kaggle.com/learn/certification/seyidardazeybek/intro-to-game-ai-and-reinforcement-learning) |
-| <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /> | [AI Agents Fundamentals](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/ardazeybek-dev/2026-12-09.png) · [LLM Fundamentals](https://huggingface.co/spaces/huggingface-course/chapter_1_exam) · [LLM Fine-tuning](https://huggingface.co/spaces/huggingface-course/unit_3_quiz) · [MCP Fundamentals](https://huggingface.co/spaces/context-course/unit_1_quiz) · [MCP for Production Automation](https://huggingface.co/spaces/context-course/unit_3_quiz) · [Supervised Fine-tuning](https://huggingface.co/spaces/smol-course/unit_1_quiz) · [Preference Alignment (DPO)](https://huggingface.co/spaces/smol-course/unit_3_quiz) · [Vision Language Models](https://huggingface.co/spaces/smol-course/unit_4_quiz) · [Classical Robotics](https://huggingface.co/spaces/robotics-course/exam_1) |
-| <img src="https://img.shields.io/badge/IBM-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM" /> | [Getting Started with Generative AI](https://www.credly.com/badges/9572f371-024c-42db-bb59-4f687046aad5) · [AI Literacy](https://www.credly.com/badges/dd569262-e8bb-41a7-acac-53ab613cdd2b) |
-| <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" /> | [Databricks Fundamentals Accreditation](https://customer-academy.databricks.com/learn/courses/2308/databricks-fundamentals-accreditation) |
-| <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" /> | [Intro to Generative AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009184) · [Intro to LLMs](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009600) · [Transformer Models and BERT Model](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009755) · [Intro to Image Generation](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009808) · [Responsible AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30175703) · [Attention Mechanism](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30175910) · [Encoder-Decoder Architecture](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30176098) · [Image Captioning Models](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30176207) · [MLOps for Generative AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30225322) · [Responsible AI: Fairness & Bias](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30225408) |
+| <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" /> | [Claude Code in Action](https://academy.claude.com/badges/fd1530f2-1a61-4d44-9810-2ada11359277) · [MCP: Advanced Topics](https://academy.claude.com/badges/1b124f79-0f65-43b4-a85a-12cba8ef60dd) |
+| <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /> | [Intro to LLMs](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009600) · [MLOps for Generative AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30225322) |
+| <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> | [AI Agents Fundamentals](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/ardazeybek-dev/2026-12-09.png) · [LLM Fine-tuning](https://huggingface.co/spaces/huggingface-course/unit_3_quiz) |
+| <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /> | [Intermediate Machine Learning](https://www.kaggle.com/learn/certification/seyidardazeybek/intermediate-machine-learning) · [Advanced SQL](https://www.kaggle.com/learn/certification/seyidardazeybek/advanced-sql) |
+| <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM" /> | [Getting Started with Generative AI](https://www.credly.com/badges/9572f371-024c-42db-bb59-4f687046aad5) |
+| <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" /> | [Databricks Fundamentals Accreditation](https://customer-academy.databricks.com/learn/courses/2308/databricks-fundamentals-accreditation) |
 
-</details>
+[All 57 certificates on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
 
 ---
 
