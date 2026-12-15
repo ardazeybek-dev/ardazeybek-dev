@@ -127,10 +127,6 @@ each one useful within ten seconds of installing it.
 | **[php-magaza](https://github.com/ardazeybek-dev/php-magaza)** | Online store in plain PHP 8.2: PayTR payment, cargo labels, SMS, B2B catalog, admin panel, 31-check end-to-end test |
 | **[forum-arastirma](https://github.com/ardazeybek-dev/forum-arastirma)** | Collects every comment from matching Reddit, Hacker News and Turkish forum threads into one clean report · Python |
 
-## 🎨 In the Browser
-
-**[K.I.T.T.](https://github.com/ardazeybek-dev/K.I.T.T)** — Knight Rider cockpit with an LLaMA-3 brain, one HTML file · [live demo](https://kitt-arda.shipstatic.com)
-
 More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=repositories).
 
 ---
