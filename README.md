@@ -135,14 +135,14 @@ More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=re
 
 | | |
 | --- | --- |
-| <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" /> | [Claude Code in Action](https://academy.claude.com/badges/fd1530f2-1a61-4d44-9810-2ada11359277) · [MCP: Advanced Topics](https://academy.claude.com/badges/1b124f79-0f65-43b4-a85a-12cba8ef60dd) |
+| <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" /> | [Building with the Claude API](https://academy.claude.com/badges/b50c4b08-02e2-43e8-8da4-4988128dbfa4) · [Claude Code in Action](https://academy.claude.com/badges/fd1530f2-1a61-4d44-9810-2ada11359277) · [MCP: Advanced Topics](https://academy.claude.com/badges/1b124f79-0f65-43b4-a85a-12cba8ef60dd) |
 | <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /> | [Intro to LLMs](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009600) · [MLOps for Generative AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30225322) |
 | <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> | [AI Agents Fundamentals](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/ardazeybek-dev/2026-12-09.png) · [LLM Fine-tuning](https://huggingface.co/spaces/huggingface-course/unit_3_quiz) |
 | <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /> | [Intermediate Machine Learning](https://www.kaggle.com/learn/certification/seyidardazeybek/intermediate-machine-learning) · [Advanced SQL](https://www.kaggle.com/learn/certification/seyidardazeybek/advanced-sql) |
 | <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM" /> | [Getting Started with Generative AI](https://www.credly.com/badges/9572f371-024c-42db-bb59-4f687046aad5) |
 | <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" /> | [Databricks Fundamentals Accreditation](https://customer-academy.databricks.com/learn/courses/2308/databricks-fundamentals-accreditation) |
 
-60 certificates in total · [more on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
+63 certificates in total · [more on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
 
 ---
 
