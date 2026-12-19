@@ -1,172 +1,41 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,100:4A00E0&height=160&section=header" alt="header banner" />
+## Arda Zeybek
 
-<h1 align="center">Hi there, I'm Arda 👋</h1>
+Full-stack developer at **Tech Talent Space**, working on [Qalentis](https://www.qalentis.com), an AI-powered hiring and HR performance platform.
+I build backend systems and developer tools, each shipped with tests and CI.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8E2DE2&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;LLM+Systems+%26+AI+Products;Rust+%2B+WebAssembly;Distributed+Systems+%26+CRDTs;Open-Source+Tools" alt="typing intro" />
-</p>
+**Stack:** Java · Spring Boot · Kafka · Go · Rust · TypeScript · Python · C# / .NET · PostgreSQL · Docker
 
-<p align="center">
-  Full-stack developer at <b>Tech Talent Space</b>, building <a href="https://www.qalentis.com">Qalentis</a> &mdash;
-  an AI-powered hiring and HR performance platform. On the side I build open-source tools in
-  Rust, Go, Zig, F#, Java, C# and Python, shipped with tests, CI and, where it fits, a live demo.
-</p>
-
-<p align="center">
-  📄 <a href="https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-EN.pdf"><b>CV (English)</b></a> &middot; <a href="https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-TR.pdf"><b>CV (Türkçe)</b></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white" alt="Zig" />
-  <img src="https://img.shields.io/badge/F%23-378BBA?style=for-the-badge&logo=fsharp&logoColor=white" alt="F#" />
-  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-</p>
+[CV (English)](https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-EN.pdf) · [CV (Türkçe)](https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-TR.pdf) · [LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek) · ardazybk18@gmail.com
 
 ---
 
-## 🔬 Systems & Algorithms — live in the browser
+### Selected work
 
-| Project | What it does | |
-| --- | --- | --- |
-| **[raft-lab](https://github.com/ardazeybek-dev/raft-lab)** | Raft consensus from scratch in Go, 500-seed deterministic fault injection | [demo](https://ardazeybek-dev.github.io/raft-lab/) |
-| **[chunkmap](https://github.com/ardazeybek-dev/chunkmap)** | Finds duplicated bytes across and *inside* files: FastCDC + BLAKE3, one static Zig binary | [report](https://ardazeybek-dev.github.io/chunkmap/) |
-| **[subdrift](https://github.com/ardazeybek-dev/subdrift)** | Fixes out-of-sync subtitles: FFT cross-correlation, framerate drift, Viterbi for cut scenes · F# | [report](https://ardazeybek-dev.github.io/subdrift/) |
-| **[twinlens](https://github.com/ardazeybek-dev/twinlens)** | Near-duplicate photos via pHash + BK-tree, keeps the best shot, fully undoable · Python | [report](https://ardazeybek-dev.github.io/twinlens/) |
-| **[microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel)** | Full stack: dynamic RBAC, RabbitMQ RPC, pgvector RAG, 99 integration tests | [demo](https://ardazeybek-dev.github.io/microservice-management-panel/) |
-
-## ⭐ Featured — [spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders)
-
-Two Spring Boot microservices that talk only through Apache Kafka: key-based ordering, parallel
-consumers with row locking, retries, a dead letter topic and idempotent consumers — each failure
-triggered by hand and covered by a test.
-
-```mermaid
-flowchart LR
-    client([client])
-    subgraph order-service
-        api[REST API] --> odb[(orders)]
-        srl[stock-results listener] --> odb
-    end
-    subgraph Kafka
-        orders[[orders]]
-        results[[stock-results]]
-        dlt[[orders.DLT]]
-    end
-    subgraph inventory-service
-        ol[orders listener] --> idb[(products +<br/>processed events)]
-    end
-
-    client -->|POST /orders| api
-    api -->|OrderCreated<br/>key = orderId| orders
-    orders --> ol
-    ol -->|StockResult| results
-    ol -. failed after retries .-> dlt
-    results --> srl
-```
-
-<details>
-<summary>Order lifecycle</summary>
-
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant O as order-service
-    participant K as Kafka
-    participant I as inventory-service
-    C->>O: POST /orders
-    O->>K: OrderCreated
-    O-->>C: 201 PENDING
-    K->>I: OrderCreated
-    I->>I: check eventId, lock row, reserve stock
-    I->>K: StockResult
-    K->>O: StockResult
-    O->>O: CONFIRMED / REJECTED
-```
-
-</details>
-
----
-
-## 🇹🇷 Türkiye toolkit
-
-Small, tested libraries for the Turkish data that general-purpose tools get wrong —
-each one useful within ten seconds of installing it.
-
-| Package | What it does | Install |
-| --- | --- | --- |
-| **[trkit](https://github.com/ardazeybek-dev/trkit)** | Correct Turkish casing (`i` → `İ`), slugify, TCKN, IBAN and plate validation · Python + CLI | `pip install trkit` |
-| **[kvkk](https://github.com/ardazeybek-dev/kvkk)** | Finds and masks Turkish personal data in files, logs and dumps, checksum-verified | `pip install kvkk` |
-| **[ekstre](https://github.com/ardazeybek-dev/ekstre)** | Bank statement exports (.xlsx, .xls, .csv) into clean, typed transactions | `pip install ekstre` |
-| **[efatura](https://github.com/ardazeybek-dev/efatura)** | Reads e-Fatura / e-Arşiv (UBL-TR) XML, checks the totals — finds real errors in 8 of GİB's own 30 samples | `pip install efatura-tr` |
-| **[bordro](https://github.com/ardazeybek-dev/bordro)** | Payroll: gross ↔ net with the 12-month cumulative income tax · TypeScript | `npm i bordro` |
-
-## 🧩 Apps
-
-| App | What it does |
+| Project | Description |
 | --- | --- |
-| **[simit-martisi](https://github.com/ardazeybek-dev/simit-martisi)** | 3D mobile game: a seagull flies the Bosphorus catching simit · live on App Store and Google Play · [download](https://ardazeybek-dev.github.io/simit-martisi/get.html) |
-| **[cihaz-servis-merkezi](https://github.com/ardazeybek-dev/cihaz-servis-merkezi)** | Device service center on ASP.NET Core + SQL Server: warranty lookup, service tickets, training with QR-verifiable certificates · [live](https://cihaz-servis-merkezi.onrender.com) |
-| **[aktar](https://github.com/ardazeybek-dev/aktar)** | Reads a bank statement, matches payments to people, fills the web panel |
-| **[php-magaza](https://github.com/ardazeybek-dev/php-magaza)** | Online store in plain PHP 8.2: PayTR payment, cargo labels, SMS, B2B catalog, admin panel, 31-check end-to-end test |
-| **[forum-arastirma](https://github.com/ardazeybek-dev/forum-arastirma)** | Collects every comment from matching Reddit, Hacker News and Turkish forum threads into one clean report · Python |
+| [spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders) | Two Spring Boot services that communicate only through Kafka: ordering by key, retries, dead letter topic, idempotent consumers |
+| [microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel) | Full-stack panel with dynamic RBAC, RabbitMQ RPC and pgvector RAG, covered by 99 integration tests |
+| [raft-lab](https://github.com/ardazeybek-dev/raft-lab) | Raft consensus in Go, tested with 500 deterministic fault-injection runs |
+| [cihaz-servis-merkezi](https://github.com/ardazeybek-dev/cihaz-servis-merkezi) | Device service center on ASP.NET Core and SQL Server: warranty lookup, service tickets, QR-verified certificates |
+| [chunkmap](https://github.com/ardazeybek-dev/chunkmap) | Finds duplicated data across and inside files with FastCDC and BLAKE3, written in Zig |
+| [simit-martisi](https://github.com/ardazeybek-dev/simit-martisi) | 3D mobile game, published on the App Store and Google Play |
 
-More projects on my [repositories page](https://github.com/ardazeybek-dev?tab=repositories).
+### Türkiye toolkit
 
----
+Small, tested libraries for Turkish data that general-purpose tools handle incorrectly.
 
-## 🎓 Certifications
-
-| | |
+| Package | Description |
 | --- | --- |
-| <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" /> | [Building with the Claude API](https://academy.claude.com/badges/b50c4b08-02e2-43e8-8da4-4988128dbfa4) · [Claude Code in Action](https://academy.claude.com/badges/fd1530f2-1a61-4d44-9810-2ada11359277) · [MCP: Advanced Topics](https://academy.claude.com/badges/1b124f79-0f65-43b4-a85a-12cba8ef60dd) |
-| <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /> | [Intro to LLMs](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30009600) · [MLOps for Generative AI](https://www.skills.google/public_profiles/8fa07fdc-a207-42bf-bb4b-80845408551f/badges/30225322) |
-| <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> | [AI Agents Fundamentals](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/ardazeybek-dev/2026-12-09.png) · [LLM Fine-tuning](https://huggingface.co/spaces/huggingface-course/unit_3_quiz) |
-| <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /> | [Intermediate Machine Learning](https://www.kaggle.com/learn/certification/seyidardazeybek/intermediate-machine-learning) · [Advanced SQL](https://www.kaggle.com/learn/certification/seyidardazeybek/advanced-sql) |
-| <img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM" /> | [Getting Started with Generative AI](https://www.credly.com/badges/9572f371-024c-42db-bb59-4f687046aad5) |
-| <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" /> | [Databricks Fundamentals Accreditation](https://customer-academy.databricks.com/learn/courses/2308/databricks-fundamentals-accreditation) |
+| [trkit](https://github.com/ardazeybek-dev/trkit) | Turkish casing, slugify, TCKN, IBAN and plate validation (Python, [JS](https://github.com/ardazeybek-dev/trkit-js)) |
+| [kvkk](https://github.com/ardazeybek-dev/kvkk) | Finds and masks Turkish personal data in files, logs and dumps |
+| [efatura](https://github.com/ardazeybek-dev/efatura) | Parses e-Fatura / e-Arşiv (UBL-TR) XML and validates the totals |
+| [ekstre](https://github.com/ardazeybek-dev/ekstre) | Converts bank statement exports into clean, typed transactions |
+| [bordro](https://github.com/ardazeybek-dev/bordro) | Payroll calculation, gross to net and net to gross (TypeScript) |
 
-64 certificates in total · [more on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
+### Open source
 
----
+- [OpsiMate](https://github.com/OpsiMate/OpsiMate): 2 merged pull requests ([#1550](https://github.com/OpsiMate/OpsiMate/pull/1550), [#1522](https://github.com/OpsiMate/OpsiMate/pull/1522))
 
-## 🐍 Watch the Snake Eat My Contributions
+### Certifications
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardazeybek-dev/ardazeybek-dev/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ardazeybek-dev/ardazeybek-dev/output/github-snake.svg" />
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/ardazeybek-dev/ardazeybek-dev/output/github-snake.svg" width="100%" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ardazybk18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
-  <a href="https://www.linkedin.com/in/seyid-arda-zeybek"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-  <a href="https://pypi.org/user/ardazeybek-dev/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="pypi" /></a>
-  <a href="https://www.npmjs.com/~ardazeybek-dev"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" /></a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=800&color=39D353&center=true&vCenter=true&width=520&lines=Thanks+for+visiting!+%F0%9F%91%8B;Keep+building+cool+things+%F0%9F%9A%80;Complexity+is+easy%3B+simplicity+takes+courage" alt="footer typing animation" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,100:8E2DE2&height=120&section=footer" alt="footer banner" />
+64 certifications, including Anthropic, Google Cloud, Hugging Face, Kaggle, IBM and Databricks. [Full list on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
