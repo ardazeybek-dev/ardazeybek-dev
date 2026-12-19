@@ -16,7 +16,7 @@ I build backend systems and developer tools, each shipped with tests and CI.
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
-[CV (English)](https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-EN.pdf) · [CV (Türkçe)](https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-TR.pdf) · ardazybk18@gmail.com
+[CV (English)](https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-EN.pdf) · [CV (Türkçe)](https://raw.githubusercontent.com/ardazeybek-dev/cv/main/Seyid-Arda-Zeybek-CV-TR.pdf)
 
 ---
 
