@@ -49,4 +49,4 @@ Small, tested libraries for Turkish data that general-purpose tools handle incor
 
 ### Certifications
 
-107 certifications, including Anthropic, Google Cloud, Hugging Face, Kaggle, Cisco, IBM, Databricks and HP LIFE. [Full list on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
+108 certifications, including Anthropic, Google Cloud, Hugging Face, Kaggle, Cisco, IBM, Databricks and HP LIFE. [Full list on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
