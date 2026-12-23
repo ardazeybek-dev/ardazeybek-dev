@@ -45,8 +45,14 @@ Small, tested libraries for Turkish data that general-purpose tools handle incor
 
 ### Open source
 
-- [OpsiMate](https://github.com/OpsiMate/OpsiMate): 2 merged pull requests ([#1550](https://github.com/OpsiMate/OpsiMate/pull/1550), [#1522](https://github.com/OpsiMate/OpsiMate/pull/1522))
+- [Symfony](https://github.com/symfony/symfony): fixed deadlock handling in the Lock component's database stores, so competing processes retry instead of failing ([#70036](https://github.com/symfony/symfony/pull/70036), merged)
 
 ### Certifications
 
-108 certifications, including Anthropic, Google Cloud, Hugging Face, Kaggle, Cisco, IBM, Databricks and HP LIFE. [Full list on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
+- **Cisco**: Ethical Hacker
+- **Anthropic**: Model Context Protocol, Advanced Topics
+- **Hugging Face**: AI Agents Fundamentals
+- **Databricks**: Generative AI Fundamentals
+- **Kaggle**: Advanced SQL
+
+[More on LinkedIn](https://www.linkedin.com/in/seyid-arda-zeybek/details/certifications/)
