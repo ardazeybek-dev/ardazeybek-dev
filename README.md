@@ -25,7 +25,7 @@ I build backend systems and developer tools, each shipped with tests and CI.
 | Project | Description |
 | --- | --- |
 | [spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders) | Two Spring Boot services that communicate only through Kafka: ordering by key, retries, dead letter topic, idempotent consumers |
-| [microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel) | Full-stack panel with dynamic RBAC, RabbitMQ RPC and pgvector RAG with a retrieval benchmark, covered by 103 integration tests |
+| [microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel) | Full-stack panel with dynamic RBAC, RabbitMQ RPC and pgvector RAG with a retrieval benchmark, covered by 109 integration tests and a Kubernetes smoke test in CI |
 | [raft-lab](https://github.com/ardazeybek-dev/raft-lab) | Raft consensus in Go, tested with 500 deterministic fault-injection runs |
 | [cihaz-servis-merkezi](https://github.com/ardazeybek-dev/cihaz-servis-merkezi) | Device service center on ASP.NET Core and SQL Server: warranty lookup, service tickets, QR-verified certificates |
 | [chunkmap](https://github.com/ardazeybek-dev/chunkmap) | Finds duplicated data across and inside files with FastCDC and BLAKE3, written in Zig |
