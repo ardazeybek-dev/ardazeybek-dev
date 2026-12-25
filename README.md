@@ -25,7 +25,7 @@ I build backend systems and developer tools, each shipped with tests and CI.
 | Project | Description |
 | --- | --- |
 | [spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders) | Two Spring Boot services that communicate only through Kafka: ordering by key, retries, dead letter topic, idempotent consumers |
-| [microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel) | Full-stack panel with dynamic RBAC, RabbitMQ RPC and pgvector RAG with a retrieval benchmark, covered by 109 integration tests and a Kubernetes smoke test in CI |
+| [microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel) | Full-stack panel with dynamic RBAC, RabbitMQ RPC and pgvector RAG with a retrieval benchmark, covered by 112 integration tests and a Kubernetes smoke test in CI |
 | [raft-lab](https://github.com/ardazeybek-dev/raft-lab) | Raft consensus in Go, tested with 500 deterministic fault-injection runs |
 | [cihaz-servis-merkezi](https://github.com/ardazeybek-dev/cihaz-servis-merkezi) | Device service center on ASP.NET Core and SQL Server: warranty lookup, service tickets, QR-verified certificates |
 | [chunkmap](https://github.com/ardazeybek-dev/chunkmap) | Finds duplicated data across and inside files with FastCDC and BLAKE3, written in Zig |
@@ -47,6 +47,9 @@ Small, tested libraries for Turkish data that general-purpose tools handle incor
 
 - [Symfony](https://github.com/symfony/symfony): fixed deadlock handling in the Lock component's database stores, so competing processes retry instead of failing ([#70036](https://github.com/symfony/symfony/pull/70036), merged)
 - [deck.gl](https://github.com/visgl/deck.gl): fixed layers with transitions crashing on WebGPU ([#11839](https://github.com/visgl/deck.gl/pull/11839), merged)
+- [autoprefixer](https://github.com/postcss/autoprefixer): fixed invalid `-webkit-gradient()` output for color stops without a position ([#1619](https://github.com/postcss/autoprefixer/pull/1619), merged)
+- [Hutool](https://github.com/chinabugotech/hutool): fixed silently wrong amounts above the `int` range ([#4475](https://github.com/chinabugotech/hutool/pull/4475), merged)
+- Go libraries: [ojg](https://github.com/ohler55/ojg/pull/381), [cascadia](https://github.com/andybalholm/cascadia/pull/107) and [gomarkdown](https://github.com/gomarkdown/markdown/pull/432), merged
 
 ### Certifications
 
