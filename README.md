@@ -25,7 +25,7 @@ I build backend systems and developer tools, each shipped with tests and CI.
 | Project | Description |
 | --- | --- |
 | [spring-kafka-orders](https://github.com/ardazeybek-dev/spring-kafka-orders) | Two Spring Boot services that communicate only through Kafka: ordering by key, retries, dead letter topic, idempotent consumers |
-| [microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel) | Full-stack panel with dynamic RBAC, RabbitMQ RPC and pgvector RAG with a retrieval benchmark, covered by 126 integration tests and a Kubernetes smoke test in CI |
+| [microservice-management-panel](https://github.com/ardazeybek-dev/microservice-management-panel) | Full-stack panel with dynamic RBAC, RabbitMQ RPC and pgvector RAG with a retrieval benchmark, covered by 120+ integration tests and a Kubernetes smoke test in CI |
 | [raft-lab](https://github.com/ardazeybek-dev/raft-lab) | Raft consensus in Go, tested with 500 deterministic fault-injection runs |
 | [cihaz-servis-merkezi](https://github.com/ardazeybek-dev/cihaz-servis-merkezi) | Device service center on ASP.NET Core and SQL Server: warranty lookup, service tickets, QR-verified certificates |
 | [chunkmap](https://github.com/ardazeybek-dev/chunkmap) | Finds duplicated data across and inside files with FastCDC and BLAKE3, written in Zig |
@@ -37,7 +37,7 @@ Small, tested libraries for Turkish data that general-purpose tools handle incor
 
 | Package | Description |
 | --- | --- |
-| [trkit](https://github.com/ardazeybek-dev/trkit) | Turkish casing, slugify, TCKN, IBAN and plate validation (Python, [JS](https://github.com/ardazeybek-dev/trkit-js)) |
+| [trkit](https://github.com/ardazeybek-dev/trkit) | Turkish casing, sorting, slugify, TCKN, IBAN and plate validation (Python, [JS](https://github.com/ardazeybek-dev/trkit-js)) |
 | [kvkk](https://github.com/ardazeybek-dev/kvkk) | Finds and masks Turkish personal data in files, logs and dumps |
 | [efatura](https://github.com/ardazeybek-dev/efatura) | Parses e-Fatura / e-Arşiv (UBL-TR) XML and validates the totals |
 | [ekstre](https://github.com/ardazeybek-dev/ekstre) | Converts bank statement exports into clean, typed transactions |
