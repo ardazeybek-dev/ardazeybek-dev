@@ -45,11 +45,14 @@ Small, tested libraries for Turkish data that general-purpose tools handle incor
 
 ### Open source
 
-- [Symfony](https://github.com/symfony/symfony): fixed deadlock handling in the Lock component's database stores, so competing processes retry instead of failing ([#70036](https://github.com/symfony/symfony/pull/70036), merged)
+[200+ merged pull requests](https://github.com/search?q=author%3Aardazeybek-dev+is%3Apr+is%3Amerged+-user%3Aardazeybek-dev&type=pullrequests) in 110+ projects, mostly bug fixes with tests. Some of them:
+
+- [Symfony](https://github.com/symfony/symfony): fixed deadlock handling in the Lock component's database stores, so competing processes retry instead of failing ([#70036](https://github.com/symfony/symfony/pull/70036)), and Ctrl+C handling on Windows ([#70146](https://github.com/symfony/symfony/pull/70146)), both merged
 - [deck.gl](https://github.com/visgl/deck.gl): fixed layers with transitions crashing on WebGPU ([#11839](https://github.com/visgl/deck.gl/pull/11839), merged)
 - [autoprefixer](https://github.com/postcss/autoprefixer): fixed invalid `-webkit-gradient()` output for color stops without a position ([#1619](https://github.com/postcss/autoprefixer/pull/1619), merged)
 - [Hutool](https://github.com/chinabugotech/hutool): fixed silently wrong amounts above the `int` range ([#4475](https://github.com/chinabugotech/hutool/pull/4475), merged)
 - Go libraries: [ojg](https://github.com/ohler55/ojg/pull/381), [cascadia](https://github.com/andybalholm/cascadia/pull/107) and [gomarkdown](https://github.com/gomarkdown/markdown/pull/432), merged
+- Also merged: [Monica](https://github.com/monicahq/monica/pull/8449) (PHP), [Humanizer](https://github.com/Humanizr/Humanizer/pull/2098) (C#), [Pygments](https://github.com/pygments/pygments/pull/3705) (Python), [JSqlParser](https://github.com/JSQLParser/JSqlParser/pull/3051) (Java) and [http4k](https://github.com/http4k/http4k/pull/1661) (Kotlin)
 
 ### Certifications
 
